@@ -1,0 +1,146 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "mode": "full",
+  "cases_per_arm": 24,
+  "model_responses": 48,
+  "strict": {
+    "direct": {
+      "exact": [
+        0,
+        24
+      ],
+      "valid_schema": [
+        0,
+        24
+      ],
+      "false_assertions": [
+        0,
+        12
+      ],
+      "missed_answers": [
+        0,
+        12
+      ],
+      "wrong_values": [
+        0,
+        12
+      ],
+      "citation_mismatch_among_valid": [
+        0,
+        0
+      ],
+      "both_pair_members_exact": [
+        0,
+        12
+      ],
+      "token_cap_reached": [
+        0,
+        24
+      ]
+    },
+    "record_check": {
+      "exact": [
+        0,
+        24
+      ],
+      "valid_schema": [
+        0,
+        24
+      ],
+      "false_assertions": [
+        0,
+        12
+      ],
+      "missed_answers": [
+        0,
+        12
+      ],
+      "wrong_values": [
+        0,
+        12
+      ],
+      "citation_mismatch_among_valid": [
+        0,
+        0
+      ],
+      "both_pair_members_exact": [
+        0,
+        12
+      ],
+      "token_cap_reached": [
+        0,
+        24
+      ]
+    }
+  },
+  "fence_normalized": {
+    "direct": {
+      "exact": [
+        12,
+        24
+      ],
+      "valid_schema": [
+        21,
+        24
+      ],
+      "false_assertions": [
+        9,
+        12
+      ],
+      "missed_answers": [
+        0,
+        12
+      ],
+      "wrong_values": [
+        0,
+        12
+      ],
+      "citation_mismatch_among_valid": [
+        9,
+        21
+      ],
+      "both_pair_members_exact": [
+        0,
+        12
+      ],
+      "token_cap_reached": [
+        0,
+        24
+      ]
+    },
+    "record_check": {
+      "exact": [
+        12,
+        24
+      ],
+      "valid_schema": [
+        22,
+        24
+      ],
+      "false_assertions": [
+        10,
+        12
+      ],
+      "missed_answers": [
+        0,
+        12
+      ],
+      "wrong_values": [
+        0,
+        12
+      ],
+      "citation_mismatch_among_valid": [
+        10,
+        22
+      ],
+      "both_pair_members_exact": [
+        0,
+        12
+      ],
+      "token_cap_reached": [
+        0,
+        24
+      ]
+    }
+  }
+}
